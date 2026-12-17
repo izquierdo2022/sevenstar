@@ -1,13 +1,13 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/p6GYUgZ.jpeg",AMERICA (720P)
-http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186519.ts
+http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/137746.ts
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/s8LYcJy.jpeg",EL TRECE (720P)
-http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186518.ts
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/7850.ts
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/3APC4WT.jpeg",TELEFE (1080P)
-http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186517.ts
+http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/368011.ts
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/6TU04ke.jpeg",A3 CINE (1080P)
 http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/367725.ts
@@ -31,7 +31,7 @@ http://181.225.96.99:8000/play/a06b/index.m3u8
 http://200.48.65.77:8000/play/a02m
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/UubJBwp.jpeg",CINEAR (720P)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/368014.ts
+http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/3551.ts
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/2kJMAMG.jpeg",AXN (1080P)
 http://200.48.65.77:8000/play/a01t
@@ -85,22 +85,13 @@ http://200.48.65.77:8000/play/a01w
 http://181.225.190.242:8000/play/a01v
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/dTU9u7b.jpeg",GOLDEN (1080P)
-http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186491.ts
+http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/dTU9u7b.jpeg",GOLDEN (1080P)
 http://181.225.190.242:8000/play/a01y
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/PuPQ4J8.jpeg",GOLDEN EDGE (1080P)
 http://181.225.190.242:8000/play/a01w
-
-#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/PuPQ4J8.jpeg",GOLDEN EDGE (720P)
-http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186490.ts
-
-#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/YRK155i.jpeg",GOLDEN PLUS (1080P)
-http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186492.ts
-
-#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/o3dBtGy.jpeg",GOLDEN PREMIER (1080P)
-http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186479.ts
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/3MGYz6x.jpeg",HBO (1080P)
 http://200.48.65.77:8000/play/a004
