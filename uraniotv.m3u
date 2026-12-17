@@ -530,9 +530,6 @@ https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/nNn80O9.jpeg",TV EXITOS (720P)
 https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
 
-#EXTINF:-1 group-title="MUSICA" tvg-logo="https://imgur.com/LLcByYK.jpeg",ZONA LATINA (480P)
-http://myultratv.com:8080/live/victorchavarriatv/d6smg6/57270.ts
-
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/Ycns0OK.jpeg",AZTECA UNO (1080P)
 http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/3801.ts
 
@@ -581,20 +578,20 @@ http://181.225.96.100:8000/play/a08o/index.m3u8
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/0QTrBei.jpeg",AMERICA (W) (1080P)
 https://americatv.cdn.mdstrm.com/live-stream-secure/6099b04d9418ac082441dd74/publish/media_5000.m3u8?_Expires=1764911725&_Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9hbWVyaWNhdHYuY2RuLm1kc3RybS5jb20vbGl2ZS1zdHJlYW0tc2VjdXJlLzYwOTliMDRkOTQxOGFjMDgyNDQxZGQ3NC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY0OTExNzI1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjE3OS42LjEwNS4zOS8zMiJ9fX1dfQ__&_Signature=ADMxLmOagfoN6PoTXbCMWtoKqMgoZpAezpN3uNPMCaxez07V~X1U8AXZgy1aG4RJgWOHwC8VhSuengU6ZabWNo2wTg0b~hGECBkfKTCuXd0GUpPiRb2KA4VLWqYSgzCDcpfVXyH~cDEpFZc7Ernz2u4N-rcukpDrQR-WjzXFKPrvtQ2Ko3VgKTdjYWiJPPNb0KlgA~sGIMzJ0DlDuOrJz3W7ZJBjwf~lVzTfGDBqDNvRvNgQKeTmrrS7YWMCBMsSuiQ2jSC4gPQsymfSXgpgkvumTQn80ux~Anqz8MHfZrLoLoJ0UU2fuE-mbBtir6MKLLmIA1AyOQFbBRICYcGHHQ__&_Key_Pair_Id=APKAICBOAD57CDQK6EDQ&aid=5b8ea6f89ff52d0770a144c4&uid=bogwo8ktYbcAnC7phEm1hY6DpIatKrtu&sid=C41K0x8cfl7EoWaiiG4VE6BpndEGvFL4&pid=cat6sxaCSYhnBhgWjIONAHg7b7urBp68&pid_dvr=HM2QF8YR7CEyFazLzMgHVKE7sYfhQ7dE&ref=https%3A%2F%2Ftvgo.americatv.com.pe%2F&without_cookies=false&listenerid=&dnt=true&access_token=EqwaMopx3KUmDSb5vSCfSl0UJ0P0yCjKknJntCsXVL8jSAYGOeLx7MxQf5HVcCOGTKovQuTuIo7&es=americatv.cdn.mdstrm.com&proto=https&pz=us&CMCD=cid%3D%226099b04d9418ac082441dd74%22%2Cmtp%3D11000%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22cat6sxaCSYhnBhgWjIONAHg7b7urBp68%22
 
-#EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/K8XZwFN.jpeg",ATV (1080P)
-http://190.93.224.42/ATV/index.m3u8
+#EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/K8XZwFN.jpeg",ATV (720P)
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/87043.ts
 
-#EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/K8XZwFN.jpeg",ATV (B) (720P)
-https://live-evg20.tv360.bitel.com.pe/FqkTFBjiZKHr4AeECw649A/1797480450/bitel/Atv-UDP_abr/playlist.m3u8?manifestfilter=video_bitrate:1-10000000&uid=12049748
+#EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/K8XZwFN.jpeg",ATV (720P)
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/184.ts
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/1JF64Yt.jpeg",ATV + (1080P)
 http://200.48.65.77:8000/play/a01b
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/beJWpgq.jpeg",EXITOSA (1080P)
-http://190.93.224.42/EXITOSA/index.m3u8
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/7904.ts
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/YqYnZhg.jpeg",GLOBAL (1080P)
-http://190.93.224.42/GLOBAL/index.m3u8
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/289515.ts
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/MbeqVnx.jpeg",LATELE (1080P)
 http://190.93.224.42/LA-TELE/index.m3u8
@@ -614,8 +611,8 @@ http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/3327.ts
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/inVwUjU.jpeg",PANAMERICANA (1080P)
 http://45.171.108.253:8888/PANAMERICANA/index.m3u8
 
-#EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/inVwUjU.jpeg",PANAMERICANA (B) (720P)
-https://live-evg20.tv360.bitel.com.pe/WF1q83cdss789J-wOUS-rw/1797480264/bitel/Panamericana-UDP_abr/playlist.m3u8?manifestfilter=video_bitrate:1-10000000&uid=12049748
+#EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/inVwUjU.jpeg",PANAMERICANA (1080P)
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/87057.ts
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/WtH9Cza.jpeg",RPP (1080P)
 http://190.93.224.42/RPP/index.m3u8
@@ -630,10 +627,10 @@ http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/151571.ts
 https://live-evg11.tv360.bitel.com.pe/bitel/utv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/afiSctU.jpeg",WILLAX (1080P)
-http://190.93.224.42/WILLAX/index.m3u8
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/97554.ts
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/A6Nnokf.jpeg",CANAL N (480P)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/3331.ts
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1341.ts
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/t7FbzfA.jpeg",PUCALLPA TV (1080P)
 https://live-evg13.tv360.bitel.com.pe/bitel/pucallpatv/playlist.m3u8?manifestfilter=video_bitrate:1-10000000&uid=12049748
