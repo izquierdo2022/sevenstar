@@ -1,13 +1,13 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/p6GYUgZ.jpeg",AMERICA (720P)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/137746.ts
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/2312.ts
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/s8LYcJy.jpeg",EL TRECE (720P)
 http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/7850.ts
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/3APC4WT.jpeg",TELEFE (1080P)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/368011.ts
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1343.ts
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/6TU04ke.jpeg",A3 CINE (1080P)
 http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/367725.ts
