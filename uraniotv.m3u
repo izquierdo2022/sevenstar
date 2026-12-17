@@ -9,8 +9,8 @@ http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/7850.ts
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/3APC4WT.jpeg",TELEFE (1080P)
 http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1343.ts
 
-#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/6TU04ke.jpeg",A3 CINE (1080P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/38480.ts
+#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/QAAAUMU.jpeg",VENEVISION (720P)
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1578.ts
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/FwVNOPX.jpeg",A3 SERIES (1080P)
 http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/40825.ts
@@ -29,9 +29,6 @@ http://181.225.96.99:8000/play/a06b/index.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/3D2wqlV.jpeg",AMC SERIES (480P)
 http://200.48.65.77:8000/play/a02m
-
-#EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/QAAAUMU.jpeg",VENEVISION (720P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1578.ts
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/2kJMAMG.jpeg",AXN (1080P)
 http://200.48.65.77:8000/play/a01t
@@ -384,7 +381,8 @@ http://181.225.190.242:8000/play/a03e
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/dwz56sm.jpeg",UNIVISION (1080P)
 http://181.225.190.242:8000/play/a03n
 
-#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/dwz56sm.jpeg",UNIVISION (1080P)
+#EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/4pR7XTX.jpeg",ADULT SWIM (1080P)
+http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/38480.ts
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/KAmkMy6.jpeg",BITME (1080P)
 http://181.225.190.242:8000/play/a00d
