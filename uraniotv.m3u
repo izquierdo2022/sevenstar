@@ -301,13 +301,13 @@ http://181.225.190.242:8000/play/a03r
 http://181.225.190.242:8000/play/a003
 
 #EXTINF:-1 group-title="ECUADOR" tvg-logo="https://i.imgur.com/q8oz7n9.jpeg",ECUAVISA (1080P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1404.ts
+http://186.33.57.100:8000/play/a2cl/index.m3u8
 
 #EXTINF:-1 group-title="ECUADOR" tvg-logo="https://i.imgur.com/wSiNyiA.jpeg",TC (720P)
 http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1416.ts
 
 #EXTINF:-1 group-title="ECUADOR" tvg-logo="https://i.imgur.com/IMP7rzU.jpeg",TELEAMAZONAS (1080P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1393.ts
+http://45.224.97.181:9999/Teleamazonas/index.m3u8
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/m4BftZ1.jpeg",AZTECA INTERNACIONAL (1080P)
 http://181.225.190.242:8000/play/a00a
