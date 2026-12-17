@@ -154,7 +154,7 @@ http://45.171.64.30:6060/play/a04n/index.m3u8
 http://181.225.190.242:8000/play/a02w
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/BQTxWZc.jpeg",STAR CHANNEL (1080P)
-http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186489.ts
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/BQTxWZc.jpeg",STAR CHANNEL (720P)
 http://181.225.190.242:8000/play/a02x
