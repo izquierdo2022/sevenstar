@@ -582,6 +582,9 @@ http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/87043.ts
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/K8XZwFN.jpeg",ATV (720P)
 http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/184.ts
 
+#EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/K8XZwFN.jpeg",ATV (1080P)
+http://190.93.224.42/ATV/index.m3u8
+
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/1JF64Yt.jpeg",ATV + (1080P)
 http://200.48.65.77:8000/play/a01b
 
