@@ -529,10 +529,10 @@ https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
 
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/Ycns0OK.jpeg",AZTECA UNO (1080P)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/3801.ts
+http://lamtv.site:8080/live/iguanet/Kwa6KPRsn7/129178.ts
 
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/zsFKF31.jpeg",AZTECA 7 (1080P)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/129033.ts
+http://lamtv.site:8080/live/iguanet/Kwa6KPRsn7/1081.ts
 
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/hKVY5Cw.jpeg",LAS ESTRELLAS (720P)
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
@@ -541,7 +541,7 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 http://181.225.190.242:8000/play/a00h
 
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/6eFDPss.jpeg",CANAL 5 (1080P)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/3719.ts
+http://lamtv.site:8080/live/iguanet/Kwa6KPRsn7/1089.ts
 
 #EXTINF:-1 group-title="INTERNACIONAL" tvg-logo="https://i.imgur.com/GH4yjEL.jpeg",CABLE NOTICIAS (1080P)
 http://181.225.190.242:8000/play/a00e
