@@ -567,6 +567,9 @@ http://181.225.190.242:8000/play/a03h
 #EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/lrqL2rk.jpeg",TODO NOVELAS (1080P)
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 
+#EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/EYzEtGV.jpeg",AMERICA INTER. (720P)
+https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470
+
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/0QTrBei.jpeg",AMERICA (1080P)
 http://190.93.224.42/AMERICA-TV/index.m3u8
 
