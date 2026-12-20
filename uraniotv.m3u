@@ -645,6 +645,9 @@ https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8?manifestf
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/UPVFpt5.jpeg",UCAYALI TV (1080P)
 https://live-evg11.tv360.bitel.com.pe/bitel/ucayalitv/playlist.m3u8?manifestfilter=video_bitrate:1-10000000&uid=12049748
 
+#EXTINF:-1 tvg-id="" tvg-name="Los Caballeros del Zodiaco: Saint Seiya - El inicio (2023)" tvg-logo="http://redworld.pro:8880/images/a8fcfa5530749abb891754dbd390d31e.jpg" group-title="⭐️Películas 2023",Los Caballeros del Zodiaco: Saint Seiya - El inicio (2023)
+http://starlatino.tv:8880/movie/claudio@874/taQzWm6YHRz8/557062.mkv
+
 
 
 
