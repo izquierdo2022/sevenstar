@@ -1,7 +1,7 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/p6GYUgZ.jpeg",AMERICA (720P)
-http://stream3.octo6874pus.cfd:80/live/9893406344/1057965533/748382.ts
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/490463
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/s8LYcJy.jpeg",EL TRECE (720P)
 http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/7850.ts
@@ -301,7 +301,7 @@ http://181.225.190.242:8000/play/a03r
 http://181.225.190.242:8000/play/a003
 
 #EXTINF:-1 group-title="ECUADOR" tvg-logo="https://i.imgur.com/q8oz7n9.jpeg",ECUAVISA (1080P)
-http://186.33.57.100:8000/play/a2cl/index.m3u8
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/347669
 
 #EXTINF:-1 group-title="ECUADOR" tvg-logo="https://i.imgur.com/wSiNyiA.jpeg",TC (720P)
 http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1416.ts
@@ -529,10 +529,10 @@ https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
 
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/Ycns0OK.jpeg",AZTECA UNO (1080P)
-http://lamtv.site:8080/live/iguanet/Kwa6KPRsn7/129178.ts
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/534768
 
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/zsFKF31.jpeg",AZTECA 7 (1080P)
-http://lamtv.site:8080/live/iguanet/Kwa6KPRsn7/1081.ts
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/534771
 
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/hKVY5Cw.jpeg",LAS ESTRELLAS (720P)
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
@@ -541,7 +541,7 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 http://181.225.190.242:8000/play/a00h
 
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/6eFDPss.jpeg",CANAL 5 (1080P)
-http://lamtv.site:8080/live/iguanet/Kwa6KPRsn7/1089.ts
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/534770
 
 #EXTINF:-1 group-title="INTERNACIONAL" tvg-logo="https://i.imgur.com/GH4yjEL.jpeg",CABLE NOTICIAS (1080P)
 http://181.225.190.242:8000/play/a00e
