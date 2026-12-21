@@ -625,7 +625,7 @@ http://190.93.224.42/RPP/index.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/telelimaSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/qXD2b1o.jpeg",TV PERU (1080P)
-https://cdnhd.iblups.net/hls/777b4d4cc0984575a7d14f6ee57dbcaf7.m3u8
+http://31.43.191.125:8080/vip6521770118863/af32e94684aa/4941
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/rkxxiv5.jpeg",UTV (1080P)
 https://live-evg11.tv360.bitel.com.pe/bitel/utv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
@@ -634,7 +634,7 @@ https://live-evg11.tv360.bitel.com.pe/bitel/utv/chunks.m3u8?manifestfilter=video
 http://200.48.65.77:8000/play/a019
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/A6Nnokf.jpeg",CANAL N (480P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1341.ts
+http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/4928.m3u8
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/t7FbzfA.jpeg",PUCALLPA TV (1080P)
 https://live-evg13.tv360.bitel.com.pe/bitel/pucallpatv/playlist.m3u8?manifestfilter=video_bitrate:1-10000000&uid=12049748
