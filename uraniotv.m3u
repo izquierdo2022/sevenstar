@@ -624,8 +624,8 @@ http://190.93.224.42/RPP/index.m3u8
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/GCpiKdr.jpeg",TELELIMA (1080P)
 https://live-evg11.tv360.bitel.com.pe/bitel/telelimaSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
 
-#EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/qXD2b1o.jpeg",TV PERU (720P)
-https://live-evg20.tv360.bitel.com.pe/Pbp0Q7UaR7IQ2rkp5JWvRA/1797887178/bitel/TVPeru-UDP_abr/playlist.m3u8?manifestfilter=video_bitrate:1-10000000&uid=12049748
+#EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/qXD2b1o.jpeg",TV PERU (1080P)
+https://cdnhd.iblups.net/hls/777b4d4cc0984575a7d14f6ee57dbcaf7.m3u8
 
 #EXTINF:-1 group-title="PERU" tvg-logo="https://i.imgur.com/rkxxiv5.jpeg",UTV (1080P)
 https://live-evg11.tv360.bitel.com.pe/bitel/utv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
