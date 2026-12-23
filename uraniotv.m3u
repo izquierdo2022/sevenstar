@@ -34,19 +34,19 @@ http://200.48.65.77:8000/play/a02m
 http://200.48.65.77:8000/play/a01t
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/2kJMAMG.jpeg",AXN (1080P)
-http://181.225.190.242:8000/play/a005
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/414483
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/hBKvZiS.jpeg",AZTECA CINEMA (1080P)
-http://181.225.190.242:8000/play/a006
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/534786
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/MjUncea.jpeg",AZTECA CLIC (1080P)
-http://181.225.190.242:8000/play/a007
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/534798
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/1hAMjuW.jpeg",CINE FAMILIAR (720P)
-http://181.225.190.242:8000/play/a00w
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/567844
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/l21HGCl.jpeg",CINE HISPANO (720P)
-http://181.225.190.242:8000/play/a00x
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/567845
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/X1ZYlO4.jpeg",CINE PREMIUM (720P)
 http://181.225.190.242:8000/play/a00y
@@ -55,13 +55,13 @@ http://181.225.190.242:8000/play/a00y
 http://200.48.65.77:8000/play/a01x
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/JGFSlMz.jpeg",CINECANAL (720P)
-http://181.225.190.242:8000/play/a00v
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/414479
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/kVrOkhv.jpeg",CINEMAX (1080P)
 http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/133790.ts
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/l4qLBqn.jpeg",DEPELICULA (1080P)
-http://181.225.190.242:8000/play/a015
+http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/oRc5Wq1.jpeg",DHE (1080P)
 http://181.225.190.242:8000/play/a017
@@ -79,16 +79,16 @@ http://181.225.96.99:8000/play/a01y/index.m3u8
 http://200.48.65.77:8000/play/a01w
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/fxChwhU.jpeg",FX (720P)
-http://181.225.190.242:8000/play/a01v
+http://31.43.191.125:8080/vip6521770118863/af32e94684aa/5165
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/dTU9u7b.jpeg",GOLDEN (1080P)
 http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/dTU9u7b.jpeg",GOLDEN (1080P)
-http://181.225.190.242:8000/play/a01y
+http://200.48.65.77:8000/play/a02l
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/PuPQ4J8.jpeg",GOLDEN EDGE (1080P)
-http://181.225.190.242:8000/play/a01w
+http://200.48.65.77:8000/play/a02k
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/3MGYz6x.jpeg",HBO (1080P)
 http://200.48.65.77:8000/play/a004
@@ -115,7 +115,7 @@ http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/4965.ts
 http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/135677.ts
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/390Ns7e.jpeg",LIFETIME (1080P)
-http://181.225.190.242:8000/play/a029
+http://200.48.65.77:8000/play/a02h
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/x5NeVK1.jpeg",PARAMOUNT (1080P)
 http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/7967.ts
@@ -127,76 +127,64 @@ http://181.225.96.99:8000/play/a01z/index.m3u8
 http://200.48.65.77:8000/play/a02r
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/4E0yrhh.jpeg",SONY CHANNEL (1080P)
-http://181.225.190.242:8000/play/a02u
+http://138.121.15.230:9002/SONY/index.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/gRPdXdR.jpeg",SONY CINE (720P)
 http://186.148.196.82:8001/play/a0a4
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/wEXj29t.jpeg",SONY MOVIES (1080P)
-http://181.225.190.242:8000/play/a02v
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/414488
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/zELwHJH.jpeg",SPACE (1080P)
 http://45.171.64.30:6060/play/a04n/index.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/zELwHJH.jpeg",SPACE (1080P)
-http://181.225.190.242:8000/play/a02w
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/414500
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/BQTxWZc.jpeg",STAR CHANNEL (1080P)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/BQTxWZc.jpeg",STAR CHANNEL (720P)
-http://181.225.190.242:8000/play/a02x
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/bGN5tri.jpeg",STUDIO UNIVERSAL (1080P)
 http://200.48.65.77:8000/play/a02o
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/bGN5tri.jpeg",STUDIO UNIVERSAL (1080P)
-http://181.225.190.242:8000/play/a02y
+http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/wR0zlMR.jpeg",TCM (1080P)
-http://181.225.190.242:8000/play/a02z
+http://181.78.14.26:4000/play/a04d/index.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/KUfDbMx.jpeg",TNT (1080P)
 http://38.226.49.253:8000/play/a05y/index.m3u8?hls
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/KUfDbMx.jpeg",TNT (1080P)
-http://181.225.190.242:8000/play/a03i
+http://45.171.64.30:6060/play/a03i/index.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/ASm08Bi.jpeg",TNT SERIES (1080P)
-http://181.225.190.242:8000/play/a03j
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/414476
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/znY6bO1.jpeg",UNIVERSAL CHANNEL (1080P)
 http://200.48.65.77:8000/play/a02p
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/znY6bO1.jpeg",UNIVERSAL CHANNEL (1080)
-http://181.225.190.242:8000/play/a03m
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/414494
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/77D1QSC.jpeg",UNIVERSAL CINEMA (1080)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/158530.ts
-
-#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/77D1QSC.jpeg",UNIVERSAL CINEMA (1080)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/3757.ts
+http://45.167.1.138:8000/play/a06m
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/J1RGt4j.jpeg",UNIVERSAL COMEDY (1080)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/153454.ts
-
-#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/J1RGt4j.jpeg",UNIVERSAL COMEDY (1080)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/150076.ts
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/414519
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/OM0VCsK.jpeg",UNIVERSAL CRIME (1080)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/158526.ts
-
-#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/OM0VCsK.jpeg",UNIVERSAL CRIME (1080)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/150075.ts
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/414520
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/4gAEKLR.jpeg",UNIVERSAL PREMIER (1080)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/3754.ts
-
-#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/4gAEKLR.jpeg",UNIVERSAL PREMIER (1080)
-http://magmas.xyz:80/live/chrsotal1/K7VNZWX37E/3756.ts
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/414525
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/bhIFyza.jpeg",USA (1080P)
-http://181.225.190.242:8000/play/a03p
+http://138.121.15.230:9002/USA/index.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/KqcCvis.jpeg",WARNER (1080P)
 http://200.48.65.77:8000/play/a002
