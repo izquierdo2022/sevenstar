@@ -310,22 +310,22 @@ http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1416.ts
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/m4BftZ1.jpeg",AZTECA INTERNACIONAL (1080P)
-http://181.225.190.242:8000/play/a00a
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/wj0clCt.jpeg",CGTN (1080P)
-http://181.225.190.242:8000/play/a00u
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/g5PRd6F.jpeg",DISCOVERY CHANNEL (1080P)
-http://38.226.49.253:8000/play/a05s/index.m3u8?hls
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/g5PRd6F.jpeg",DISCOVERY CHANNEL (1080P)
 http://181.225.190.242:8000/play/a019
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/gr90TZO.jpeg",DISCOVERY H&H (720P)
-http://181.225.190.242:8000/play/a01a
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/UirfEuL.jpeg",DISCOVERY SCIENCE (1080P)
-http://181.225.190.242:8000/play/a01c
+http://181.224.200.5:2277/play/a0bj/index.m3u8
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/zbCjAnb.jpeg",DISTRITO COMEDIA (1080P)
 http://200.48.65.77:8000/play/a011
@@ -355,16 +355,16 @@ http://181.225.190.242:8000/play/a023
 http://181.225.190.242:8000/play/a024
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/Zl6d2in.jpeg",ID DISCOVERY (720P)
-http://181.225.190.242:8000/play/a026
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/ILzehmv.jpeg",IVC (720P)
 http://181.225.190.242:8000/play/a027
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/zRm1k8B.jpeg",LOVE NATURE (1080P)
-http://181.225.190.242:8000/play/a02a
+http://200.48.65.77:8000/play/a02f
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/Hh8wlcX.jpeg",NAT GEO (1080P)
-http://38.226.49.253:8000/play/a05x/index.m3u8?hls
+http://200.48.65.77:8000/play/a02e
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/Hh8wlcX.jpeg",NATGEO (720)
 http://181.225.190.242:8000/play/a02i
@@ -385,34 +385,34 @@ http://181.225.190.242:8000/play/a03n
 http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/38480.ts
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/KAmkMy6.jpeg",BITME (1080P)
-http://181.225.190.242:8000/play/a00d
+http://200.48.65.77:8000/play/a020
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/VOqmz3Z.jpeg",CANAL INFANTIL (720P)
 http://181.225.190.242:8000/play/a00j
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/T9jqERe.jpeg",CARTOON NETWORK (1080P)
-http://181.225.190.242:8000/play/a00s
+http://stream3.octo6874pus.cfd:80/live/9893406344/1057965533/531445.ts
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/awAjVbs.jpeg",CARTOONITO (1080P)
-http://181.225.190.242:8000/play/a00t
+http://200.48.65.77:8000/play/a021
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/SnGwlaj.jpeg",DISCOVERY KIDS (720P)
-http://181.225.190.242:8000/play/a01b
+http://200.48.65.77:8000/play/a00o
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/Mr4fSOQ.jpeg",DISNEY CHANNEL (720P)
-http://181.225.190.242:8000/play/a01e
+http://200.48.65.77:8000/play/a00w
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/uks8a4w.jpeg",DISNEY JUNIOR (720P)
-http://181.225.190.242:8000/play/a01f
+http://200.48.65.77:8000/play/a00c
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/WFGOkwI.jpeg",DREAMWORKS (1080P)
 http://181.225.190.242:8000/play/a01h
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/4GEsDeJ.jpeg",NICKELODEON (1080P)
-http://181.225.190.242:8000/play/a02j
+http://181.78.79.131:8000/play/a0qm
 
 #EXTINF:-1 group-title="INFANTIL" tvg-logo="https://i.imgur.com/SVXrcCT.jpeg",TOONCAST (1080P)
-http://181.225.190.242:8000/play/a03k
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 
 #EXTINF:-1 group-title="INTERNACIONAL" tvg-logo="https://i.imgur.com/hxugweG.jpeg",24 HORAS (1080P)
 https://ztnr.rtve.es/ztnr/1694255.m3u8
