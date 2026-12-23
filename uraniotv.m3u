@@ -4,16 +4,16 @@
 http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/490463
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/s8LYcJy.jpeg",EL TRECE (720P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/7850.ts
+http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/4729.m3u8
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/3APC4WT.jpeg",TELEFE (1080P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1343.ts
+http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/4807.m3u8
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/QAAAUMU.jpeg",VENEVISION (720P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1578.ts
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/505025
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/FwVNOPX.jpeg",A3 SERIES (1080P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/40825.ts
+http://31.43.191.125:8080/live/VIP0191170165882838/0c2c0c0a9134/800.ts
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/pSoDt4u.jpeg",A&E (1080P)
 http://200.48.65.77:8000/play/a01s
@@ -334,7 +334,7 @@ http://200.48.65.77:8000/play/a011
 http://181.225.190.242:8000/play/a01g
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/donCXFd.jpeg",E! (1080P)
-http://181.225.190.242:8000/play/a01i
+http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/4755.m3u8
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/hvBxpmq.jpeg",ENLACE JUVENIL (720P)
 http://181.225.190.242:8000/play/a01j
