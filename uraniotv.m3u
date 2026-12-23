@@ -202,19 +202,19 @@ http://181.225.190.242:8000/play/a03p
 http://200.48.65.77:8000/play/a002
 
 #EXTINF:-1 group-title="CL" tvg-logo="https://i.imgur.com/OHXCoqk.jpeg",TVN (1080P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/87265.ts
+http://200.48.65.77:8000/play/a028
 
 #EXTINF:-1 group-title="CL" tvg-logo="https://i.imgur.com/l82WtAy.jpeg",CANAL 13 (1080P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/2471.ts
+http://31.43.191.125:8080/live/VIP015301741083596362/1e3447dd922f/134032.ts
 
 #EXTINF:-1 group-title="CL" tvg-logo="https://i.imgur.com/2fsCSDR.jpeg",CHILEVISION (1080P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/864.ts
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/58287
 
 #EXTINF:-1 group-title="CL" tvg-logo="https://i.imgur.com/Lo95Wm4.jpeg",LA RED (1080P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/100635.ts
+http://186.33.57.100:8000/play/a2sz/index.m3u8
 
-#EXTINF:-1 group-title="CL" tvg-logo="https://i.imgur.com/twNOjhh.jpeg",MEGA (1080P)
-http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/875.ts
+#EXTINF:-1 group-title="CL" tvg-logo="https://i.imgur.com/twNOjhh.jpeg",MEGA (720P)
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/28244
 
 #EXTINF:-1 group-title="COLOMBIA" tvg-logo="https://i.imgur.com/LF5Uc2d.jpeg",CARACOL (1080P)
 http://181.225.190.242:8000/play/a00o
