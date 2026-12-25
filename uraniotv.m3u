@@ -424,13 +424,13 @@ http://181.225.190.242:8000/play/a00c
 https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/KWQm2WS.jpeg",HTV (1080P)
-http://181.225.190.242:8000/play/a025
+http://stream3.octo6874pus.cfd:80/live/9893406344/1057965533/717233.ts
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/Z54edDV.jpeg",KARIBEÑA (720P)
 https://iptv-kg3s-video.gkplaystreaming.online/karibenatv_685a-pe-a5676-584412/index.m3u8
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/KPBSOG7.jpeg",LA KALLE (1080P)
-http://181.225.190.242:8000/play/a028
+https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/BxVIrwL.jpeg",MAGIC BG (720P)
 https://bss1.neterra.tv/magictv/magictv.m3u8
@@ -444,26 +444,17 @@ http://181.225.190.242:8000/play/a02d
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/ZmKlyy2.jpeg",MIMUSICA REGGAETON (720P)
 http://181.78.12.119:16123/play/ch53/index.m3u8
 
-#EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/ZmKlyy2.jpeg",MIMUSICA REGGAETON (720P)
-http://181.225.190.242:8000/play/a02e
-
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/g0K2Egm.jpeg",MIMUSICA ROMANTICA (720P)
 http://181.78.12.119:16123/play/ch54/index.m3u8
 
-#EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/g0K2Egm.jpeg",MIMUSICA ROMANTICA (720P)
-http://181.225.190.242:8000/play/a02f
-
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/3uekjIF.jpeg",MIMUSICA SALSA (720P)
 http://181.78.12.119:16123/play/ch55/index.m3u8
-
-#EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/3uekjIF.jpeg",MIMUSICA SALSA (720P)
-http://181.225.190.242:8000/play/a02g
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/KtYPH02.jpeg",MTV (1080P)
 http://38.226.49.253:8000/play/a068/index.m3u8?hls
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/KtYPH02.jpeg",MTV (1080P)
-http://181.225.190.242:8000/play/a02h
+http://31.43.191.125:8080/live/VIP015301741083596362/1e3447dd922f/5184.ts
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/eCuGhHa.jpeg",MUSIC TOP (1080P)
 http://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
@@ -474,26 +465,14 @@ https://newstream.mediawork.cz/retrotv/smil:retrotv_new.smil/playlist.m3u8?Playl
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/Ym1amOU.jpeg",RUMBA TV (1080P)
 http://200.48.65.77:8000/play/a01z
 
-#EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/Ym1amOU.jpeg",RUMBA TV (1080P)
-http://181.225.190.242:8000/play/a02r
-
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/aPbYImt.jpeg",TELEHIT (1080P)
 http://200.48.65.77:8000/play/a010
-
-#EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/aPbYImt.jpeg",TELEHIT (720P)
-http://181.225.190.242:8000/play/a035
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/jY2WQNl.jpeg",TELEHIT MUSICA (1080P)
 http://200.48.65.77:8000/play/a018
 
-#EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/jY2WQNl.jpeg",TELEHIT MUSICA (1080P)
-http://181.225.190.242:8000/play/a036
-
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/taqqo4b.jpeg",TELEHIT MUSICA PLUS (1080P)
 http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/2086.ts
-
-#EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/vZpDIA0.jpeg",TELENOSTALGIA (1080P)
-http://181.225.190.242:8000/play/a03a
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/4jDl2nf.jpeg",TOP LATINO (404P)
 https://live-evg11.tv360.bitel.com.pe/bitel/toplatino/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
@@ -526,31 +505,31 @@ http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/534771
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/hKVY5Cw.jpeg",LAS ESTRELLAS (1080P)
-http://181.225.190.242:8000/play/a00h
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/135431
 
 #EXTINF:-1 group-title="MEXICO" tvg-logo="https://i.imgur.com/6eFDPss.jpeg",CANAL 5 (1080P)
 http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/534770
 
 #EXTINF:-1 group-title="INTERNACIONAL" tvg-logo="https://i.imgur.com/GH4yjEL.jpeg",CABLE NOTICIAS (1080P)
-http://181.225.190.242:8000/play/a00e
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/318369
 
 #EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/Rbw4jkx.jpeg",AZTECA CORAZON (720P)
-http://181.225.190.242:8000/play/a008
+http://31.43.191.125:8080/live/VIP015301741083596362/1e3447dd922f/5114.ts
 
 #EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/Mg6BUJR.jpeg",KANAL D DRAMA (1080P)
 https://amg01602-themahqfrance-vivekanald-samsungspain-uu2zn.amagi.tv/playlist/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
 
 #EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/gMjtttZ.jpeg",PASIONES (1080P)
-https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/135435
 
 #EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/gMjtttZ.jpeg",PASIONES (1080P)
 http://181.225.96.99:8000/play/a06k/index.m3u8
 
 #EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/GHeEK6C.jpeg",TLNOVELAS (1080P)
-http://181.225.190.242:8000/play/a03f
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/135436
 
 #EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/lDbwljA.jpeg",TNT NOVELAS (1080P)
-http://181.225.190.242:8000/play/a03h
+http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/422647
 
 #EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/lrqL2rk.jpeg",TODO NOVELAS (1080P)
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
