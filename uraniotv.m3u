@@ -1,7 +1,7 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/p6GYUgZ.jpeg",AMERICA (720P)
-http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/490463
+http://31.43.191.125:8080/live/VIP015301741083596362/1e3447dd922f/4723.ts
 
 #EXTINF:-1 group-title="ARGENTINA" tvg-logo="https://i.imgur.com/s8LYcJy.jpeg",EL TRECE (720P)
 http://31.43.191.125:8080/live/VIP0183179442621628/adnsazkgwfki/4729.m3u8
