@@ -528,6 +528,9 @@ http://181.225.96.99:8000/play/a06k/index.m3u8
 #EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/GHeEK6C.jpeg",TLNOVELAS (1080P)
 http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/135436
 
+#EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/GHeEK6C.jpeg",TLNOVELAS (480P)
+http://200.48.65.77:8000/play/a00y
+
 #EXTINF:-1 group-title="NOVELAS" tvg-logo="https://i.imgur.com/lDbwljA.jpeg",TNT NOVELAS (1080P)
 http://starlatino.tv:8880/claudio@874/taQzWm6YHRz8/422647
 
