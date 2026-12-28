@@ -424,7 +424,7 @@ http://181.225.190.242:8000/play/a00c
 https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/KWQm2WS.jpeg",HTV (1080P)
-http://stream3.octo6874pus.cfd:80/live/9893406344/1057965533/717233.ts
+http://181.225.96.102:8000/play/a07j/index.m3u8
 
 #EXTINF:-1 group-title="MUSICA" tvg-logo="https://i.imgur.com/Z54edDV.jpeg",KARIBEÑA (720P)
 https://iptv-kg3s-video.gkplaystreaming.online/karibenatv_685a-pe-a5676-584412/index.m3u8
