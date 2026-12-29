@@ -69,6 +69,15 @@ http://181.225.190.242:8000/play/a017
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/jmbDmpC.jpeg",ENT CHANNEL (1080P)
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
 
+#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/FsRQqjX.jpeg",ENT CLASSIC (1080P)
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/i11SVpO.jpeg",ENT COMEDY (1080P)
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/aHQIgsp.jpeg",ENT DRAMA (1080P)
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
+
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/TmXStuV.jpeg",FMH FAMILY (1080P)
 http://181.225.96.99:8000/play/a01v/index.m3u8
 
