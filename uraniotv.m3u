@@ -318,7 +318,10 @@ http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1416.ts
 #EXTINF:-1 group-title="ECUADOR" tvg-logo="https://i.imgur.com/IMP7rzU.jpeg",TELEAMAZONAS (1080P)
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
 
-#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/HZfwdZg.jpeg",EL CHAVO DEL 8 (24/7)
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/HZfwdZg.jpeg",EL CHAVO DEL 8 (1) (24/7)
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/HZfwdZg.jpeg",EL CHAVO DEL 8 (2) (24/7)
 https://183.giatvcdn.com/giatvplayout7/giatv-208870/playlist.m3u8
 
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/m4BftZ1.jpeg",AZTECA INTERNACIONAL (1080P)
@@ -855,10 +858,14 @@ http://starlatino.tv:8880/movie/claudio@874/taQzWm6YHRz8/554974.mp4
 #EXTINF:-1 tvg-id="" tvg-name="Basjo La Piel (1996)" tvg-logo="https://i.imgur.com/zUdxu1z.jpeg" group-title="⭐️Butaca Peru",Bajo La Piel (1996)
 http://starlatino.tv:8880/movie/claudio@874/taQzWm6YHRz8/554982.mp4
 
-#EXTINF:-1 tvg-id="" tvg-name="Radio Planeta 107.7 " tvg-logo="https://i.imgur.com/Jjhl53X.jpeg" group-title="⭐️ RADIOS PERU",Radio Planeta 107.7
+#EXTINF:-1 tvg-id="" tvg-name="Radio Planeta 107.7" tvg-logo="https://i.imgur.com/Jjhl53X.jpeg" group-title="⭐️ RADIOS PERU",Radio Planeta 107.7
 https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6839e274f40e6b9832e37633/playlist.m3u8?aid=68386a6e44ba64f6064b25c9&property=aiir&pid=o4csIopuO8rfTFRfNIHuGsOn4sWfEsyr&sid=I72l5vKJ1xzxnIpdk6VgwKNHRultnPRR&uid=ukvSkMHIt4uukpZLbjjr50yXvUZ0C0Uw&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1798432262124&ot=KaeyQDAlBPu5VcalQn7xcQ&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&aw_0_1st.playerId=aiir&liveId=6839e274f40e6b9832e37633&referer=https%3A%2F%2Fwww.oigo.com%2F&propertyName=aiir&propertyType=rss-app&listenerId=ukvSkMHIt4uukpZLbjjr50yXvUZ0C0Uw
 
+#EXTINF:-1 tvg-id="" tvg-name="NUEVA Q" tvg-logo="https://i.imgur.com/7m9xkWi.jpeg" group-title="⭐️ RADIOS PERU",NUEVA Q
+https://us-b4-p-e-jn18-audio.cdn.mdstrm.com/live-audio-aw/6839e1f153fcf56d988d5943/playlist.m3u8?aid=68386a6e44ba64f6064b25c9&property=aiir&pid=PYnnMXhZmY18QryVDCjgtVypUx5sIH5T&sid=i1MMnMU2NEbvZNYi5qwV0tYAI9MmqaeN&uid=yDYROsR0KNyE6FGn9Sm7TQFtWawR2RMQ&es=us-b4-p-e-jn18-audio.cdn.mdstrm.com&ote=1798612482633&ot=5_A1sFr0HKLBZSw8KWnpbA&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&aw_0_1st.playerId=aiir&liveId=6839e1f153fcf56d988d5943&referer=https%3A%2F%2Fwww.oigo.com%2F&propertyName=aiir&propertyType=rss-app&listenerId=yDYROsR0KNyE6FGn9Sm7TQFtWawR2RMQ
 
+#EXTINF:-1 tvg-id="" tvg-name="RITMO ROMANTICA" tvg-logo="https://i.imgur.com/jSINuyL.jpeg" group-title="⭐️ RADIOS PERU",RITMO ROMANTICA
+https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/6839e2376607bdf6b2fcde27/playlist.m3u8?aid=68386a6e44ba64f6064b25c9&property=aiir&pid=jgt4ty2VIGmPnhq5U9mLW9dLDVmKi0lG&sid=RqEszfBj1wzLeOwfjYOZ6EtTzXEIuoy8&uid=zO0uqgrdQlOtOdKdSlEMpz9lbxrofNA2&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1798612803162&ot=ZVZUiD7lkY0TbuTYoQVqCg&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&aw_0_1st.playerId=aiir&liveId=6839e2376607bdf6b2fcde27&referer=https%3A%2F%2Fwww.oigo.com%2F&propertyName=aiir&propertyType=rss-app&listenerId=zO0uqgrdQlOtOdKdSlEMpz9lbxrofNA2
 
 
 
