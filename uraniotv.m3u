@@ -318,6 +318,9 @@ http://visiona2.digital:80/live/OscarDavid/BVRjjxXfzF/1416.ts
 #EXTINF:-1 group-title="ECUADOR" tvg-logo="https://i.imgur.com/IMP7rzU.jpeg",TELEAMAZONAS (1080P)
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
 
+#EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/HZfwdZg.jpeg",EL CHAVO DEL 8 (24/7)
+https://183.giatvcdn.com/giatvplayout7/giatv-208870/playlist.m3u8
+
 #EXTINF:-1 group-title="ENTRETENIMIENTO" tvg-logo="https://i.imgur.com/m4BftZ1.jpeg",AZTECA INTERNACIONAL (1080P)
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 
