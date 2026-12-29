@@ -63,7 +63,7 @@ http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/133790.ts
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/l4qLBqn.jpeg",DEPELICULA (1080P)
 http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="CINE | ENT CHANNEL" tvg-logo="https://imgur.com/e79fe2d0-b427-4459-8cb7-c75bb7008ec0" group-title="⭐️ CINE  ",ENT CHANNEL
+#EXTINF:-1 tvg-id="" tvg-name="ENT CHANNEL" tvg-logo="https://i.imgur.com/jmbDmpC.jpeg" group-title="⭐️ CINE  ",ENT CHANNEL
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://i.imgur.com/oRc5Wq1.jpeg",DHE (1080P)
